@@ -1,10 +1,10 @@
 package backend;
 
-class Engenheiro extends Habitante{
+public class controllerEngenheiro extends controllerHabitante{
 
     private String especialidadeEngenheiro;
 
-    public Engenheiro(String nomeEngenheiro, String emailEngenheiro, String passwordEngenheiro, String profissaoEngenheiro, 
+    public controllerEngenheiro(String nomeEngenheiro, String emailEngenheiro, String passwordEngenheiro, String profissaoEngenheiro, 
     String especialidadeEngenheiro) 
     {
         super(nomeEngenheiro, emailEngenheiro, passwordEngenheiro, profissaoEngenheiro);
@@ -26,8 +26,4 @@ class Engenheiro extends Habitante{
     {
         return "\nNome: " + getNomeHabitante() + "; Profissao: " + getProfissaoHabitante() + "; Especialidade: " + especialidadeEngenheiro + ".\n";
     }
-}
-
-public class controllerEngenheiro{
-    
 }

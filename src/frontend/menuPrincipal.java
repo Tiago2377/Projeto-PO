@@ -1,10 +1,19 @@
 package frontend;
 
+import backend.serviceEngenheiro; 
+import backend.controllerEngenheiro; 
+import backend.validatorEngenheiro; 
+import java.util.Scanner; 
+
 public class menuPrincipal {
     public static void main(String[] args)
     {
         // Declaração de Variáveis: 
         int opcao=0; 
+        serviceEngenheiro s = new serviceEngenheiro(); 
+        controllerEngenheiro engenheiro; 
+        validatorEngenheiro v; 
+        Scanner scanner = new Scanner(System.in); 
 
         // MENU PRINCIPAL: 
         do
@@ -20,6 +29,7 @@ public class menuPrincipal {
                 // Registar Habitante: 
                 case 1:
                     {
+                        s.service(engenheiro, v, scanner); 
                         break; 
                     }
 
@@ -43,6 +53,8 @@ public class menuPrincipal {
             }
 
         }while(opcao != 4); 
+
+        scanner.close();
 
         // O programa encerra aqui: 
         System.exit(0); 

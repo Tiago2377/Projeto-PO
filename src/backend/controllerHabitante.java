@@ -1,6 +1,6 @@
 package backend; 
 
-class Habitante{
+public class controllerHabitante{
     // private final int idHabitante; -> tenho de usar aqui a class sistema que vai me ajudar a colocar um id único para cada Habitante. Pois essa class vai possuir uma variável static.  
     private String nomeHabitante; 
     private String emailHabitante; 
@@ -8,7 +8,7 @@ class Habitante{
     private String profissaoHabitante;
 
     // Construtor: 
-    public Habitante(String nomeHabitante, String emailHabitante, String passwordHabitante, String profissaoHabitante)
+    public controllerHabitante(String nomeHabitante, String emailHabitante, String passwordHabitante, String profissaoHabitante)
     {
         this.nomeHabitante = nomeHabitante; 
         this.emailHabitante = emailHabitante; 
@@ -57,9 +57,5 @@ class Habitante{
     {
         this.profissaoHabitante = newProfissao; 
     }
-
-}
-
-class controllerHabitante{
 
 }
