@@ -1,16 +1,19 @@
 package backend;
 
-public class controllerEngenheiro extends controllerHabitante{
+public class Engenheiro extends Habitante{
 
     private String especialidadeEngenheiro;
 
-    public controllerEngenheiro(String nomeEngenheiro, String emailEngenheiro, String passwordEngenheiro, String profissaoEngenheiro, 
+    // Construtor: 
+    public Engenheiro(String nomeEngenheiro, String emailEngenheiro, String passwordEngenheiro, String profissaoEngenheiro, 
     String especialidadeEngenheiro) 
     {
         super(nomeEngenheiro, emailEngenheiro, passwordEngenheiro, profissaoEngenheiro);
         this.especialidadeEngenheiro = especialidadeEngenheiro;
     }
-
+    
+    // Funções get() e set(): 
+    
     public String getEspecialidadeEngenheiro()
     {
         return especialidadeEngenheiro;

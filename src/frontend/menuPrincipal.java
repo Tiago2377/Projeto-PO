@@ -1,9 +1,9 @@
 package frontend;
 
-import backend.serviceEngenheiro; 
-import backend.controllerEngenheiro; 
-import backend.validatorEngenheiro; 
-import java.util.Scanner; 
+import backend.Engenheiro; 
+import backend.ValidatorEngenheiro; 
+import java.util.Scanner;
+import java.util.ArrayList;  
 
 public class menuPrincipal {
     public static void main(String[] args)
@@ -11,8 +11,9 @@ public class menuPrincipal {
         // Declaração de Variáveis: 
         int opcao=0; 
         serviceEngenheiro s = new serviceEngenheiro(); 
-        controllerEngenheiro engenheiro; 
-        validatorEngenheiro v; 
+        ArrayList<Engenheiro> engenheiros = new ArrayList<>(); // estou a criar a lista de arrays, em que tudo aponta para NULL.
+        Engenheiro engenheiro = null;
+        ValidatorEngenheiro v = new ValidatorEngenheiro(); 
         Scanner scanner = new Scanner(System.in); 
 
         // MENU PRINCIPAL: 
@@ -22,14 +23,19 @@ public class menuPrincipal {
             System.out.println("1 - Registar Habitante;");
             System.out.println("2 - Registar Colónia;"); 
             System.out.println("3 - Registar Missao;"); 
-            System.out.print("4 - Sair;");
+            System.out.println("4 - Sair;\n");
+
+            System.out.print("Introduza uma opcao: "); 
+            opcao = scanner.nextInt(); 
+
+            scanner.nextLine(); 
 
             switch (opcao)
             {
                 // Registar Habitante: 
                 case 1:
                     {
-                        s.service(engenheiro, v, scanner); 
+                        s.service(engenheiros, engenheiro, v, scanner); 
                         break; 
                     }
 

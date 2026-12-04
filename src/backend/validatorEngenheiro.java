@@ -1,88 +1,54 @@
 package backend;
 
-import java.util.Scanner; 
-
-public class validatorEngenheiro{
+public class ValidatorEngenheiro{
 
     // Função que verifica o nome: 
-    public String validaNome(String nomeEngenheiro, Scanner scanner)
+    public boolean validaNome(String nomeEngenheiro)
     { 
-        while(nomeEngenheiro.trim().isEmpty())
-        {
-            System.out.println("\n+-----------------------------------------------------+"); 
-            System.out.println("| O nome que introduziu para o Engenheiro é inválido! |\n"); 
-            System.out.println("+-----------------------------------------------------+"); 
+        // Caso esteja vazio: 
+        if(nomeEngenheiro.trim().isEmpty()) return true; 
 
-            System.out.print("\nIntroduza novamento o nome: "); 
-            nomeEngenheiro = scanner.nextLine(); 
-
-            System.out.print("\nA verificar o nome introduzido...\n"); 
-        }
-
-        return nomeEngenheiro; 
+        // Caso não esteja vazio: 
+        else return false; 
     }
 
     // Função que verifica o email: 
-    public String validaEmail(String emailEngenheiro, Scanner scanner)
+    public boolean validaEmail(String emailEngenheiro)
     {
-        while(!emailEngenheiro.endsWith("@gmail.com"))
-        {
-            System.out.println("\n+------------------------------------+"); 
-            System.out.println("| O email que introduziu é inválido! |\n"); 
-            System.out.println("+------------------------------------+"); 
-
-            System.out.print("\nIntroduza novamente o email: "); 
-            emailEngenheiro = scanner.next(); 
-        }
-
-        return emailEngenheiro; 
+        // Caso o email esteja errado:  
+        if(!emailEngenheiro.endsWith("@gmail.com")) return true; 
+        
+        // Caso o email não esteja errado: 
+        else return false; 
     }
 
     // Função que verifica a password: 
-    public String validaPassword(String passwordEngenheiro, Scanner scanner)
+    public boolean validaPassword(String passwordEngenheiro)
     {
-         while(passwordEngenheiro.trim().isEmpty())
-        {
-            System.out.println("\n+---------------------------------------+"); 
-            System.out.println("| A password que introduziu é inválida! |\n"); 
-            System.out.println("+---------------------------------------+"); 
-
-            System.out.print("\nIntroduza novamente a password: "); 
-            passwordEngenheiro = scanner.next(); 
-        }
-
-        return passwordEngenheiro; 
+        // Caso esteja vazio: 
+        if(passwordEngenheiro.trim().isEmpty()) return true; 
+        
+        // Caso não esteja vazio: 
+        else return false; 
     }
 
     // Função que verifica a profissão: 
-    public String validaProfissao(String profissaoEngenheiro, Scanner scanner)
+    public boolean validaProfissao(String profissaoEngenheiro)
     {
-        while(profissaoEngenheiro.trim().isEmpty())
-        {
-            System.out.println("\n+----------------------------------------+"); 
-            System.out.println("| A profissao que introduziu é inválida! |\n"); 
-            System.out.println("+----------------------------------------+");
-
-            System.out.print("\nIntroduza novamente a profissao: "); 
-            profissaoEngenheiro = scanner.nextLine(); 
-        }
-
-        return profissaoEngenheiro;
+        // Caso esteja vazio: 
+        if(profissaoEngenheiro.trim().isEmpty()) return true;  
+        
+        // Caso não esteja vazio: 
+        else return false; 
     }
 
     // Função que verifica a especialidade: 
-    public String validaEspecialidade(String especialidadeEngenheiro, Scanner scanner)
+    public boolean validaEspecialidade(String especialidadeEngenheiro)
     {
-        while(especialidadeEngenheiro.trim().isEmpty())
-        {
-            System.out.println("\n+--------------------------------------------+"); 
-            System.out.println("| A especialidade que introduziu é inválida! |\n"); 
-            System.out.println("+--------------------------------------------+");
-
-            System.out.print("\nIntroduza novamente a especialidade: "); 
-            especialidadeEngenheiro = scanner.nextLine(); 
-        }
-
-        return especialidadeEngenheiro; 
+        // Caso esteja vazio: 
+        if(especialidadeEngenheiro.trim().isEmpty()) return true; 
+        
+        // Caso não esteja vazio: 
+        else return false; 
     }
 }
