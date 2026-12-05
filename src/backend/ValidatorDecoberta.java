@@ -42,7 +42,6 @@ public class ValidatorDecoberta {
         } else {
             return true;
         }
-
     }
 
     public boolean validarResponsavel(Habitante responsavel, Missao missao) {
