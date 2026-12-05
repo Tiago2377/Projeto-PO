@@ -1,11 +1,7 @@
 package backend;
 
 public class ValidatorExplorador {
-<<<<<<< HEAD
-
-=======
     
->>>>>>> 5f5750b2d8b8de7862e9ce1fd5535f1acfac7334
     // Função que verifica o nome: 
     public boolean validaNome(String nomeExplorador)
     { 
