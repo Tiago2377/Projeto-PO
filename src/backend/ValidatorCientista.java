@@ -43,7 +43,7 @@ public class ValidatorCientista {
     }
 
     // Função que verifica a especialidade: 
-    public boolean validaEspecialidade(String especialidadeCientista)
+    public boolean validaArea(String especialidadeCientista)
     {
         // Caso esteja vazio: 
         if(especialidadeCientista.trim().isEmpty()) return true; 

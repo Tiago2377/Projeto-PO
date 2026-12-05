@@ -1,9 +1,8 @@
 package backend;
 
 public class Explorador extends Habitante{
-
     
-    // Construtor: 
+    // Construtor:  
     public Explorador(String nomeExplorador, String emailExplorador, String passwordExplorador, String profissaoExplorador)
     {
         super(nomeExplorador, emailExplorador, passwordExplorador, profissaoExplorador); 
@@ -15,4 +14,3 @@ public class Explorador extends Habitante{
         return "\nNome do Explorador: " + getNomeHabitante() + "; Profissao: " + getProfissaoHabitante() + ".\n"; 
     }
 }
-

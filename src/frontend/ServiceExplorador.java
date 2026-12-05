@@ -1,7 +1,10 @@
 package frontend; 
 
+// 1. Imports Gerais: 
 import java.util.Scanner; 
 import java.util.ArrayList; 
+
+// Imports do Exporador:
 import backend.Explorador; 
 import backend.ValidatorExplorador; 
 
