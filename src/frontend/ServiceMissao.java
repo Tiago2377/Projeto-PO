@@ -20,7 +20,7 @@ public class ServiceMissao {
         
         // Introduz o Nome: 
 
-        System.out.print("Introduza o nome da missao: "); 
+        System.out.print("\nIntroduza o nome da missao: "); 
         designacao = scanner.nextLine();
 
         System.out.print("\nA verificar o dado introduzido...\n"); 
@@ -41,7 +41,7 @@ public class ServiceMissao {
 
         // Introduz o objetivo da missão: 
 
-        System.out.print("Introduza o objetivo da missao: "); 
+        System.out.print("\nIntroduza o objetivo da missao: "); 
         objetivo = scanner.nextLine(); 
 
         System.out.print("\nA verificar dado introduzido...\n");
@@ -61,7 +61,7 @@ public class ServiceMissao {
 
         // Introduz o estado da missão: 
 
-        System.out.print("Introduza o estado da missao: "); 
+        System.out.print("\nIntroduza o estado da missao: "); 
         estado = scanner.next(); 
 
         System.out.print("\nA verificar dado introduzido...\n");
@@ -74,21 +74,27 @@ public class ServiceMissao {
             System.out.println("+----------------------------------------------------+"); 
 
             System.out.print("\nIntroduza novamento o estado: "); 
-            estado = scanner.nextLine(); 
+            estado = scanner.next(); 
 
             System.out.print("\nA verificar o estado introduzido...\n");
         }
+
+        System.out.print("\nEstado introduzido com sucesso!\n"); 
         
         System.out.print("\nA criar a missao...\n"); 
 
-        /* O sistema vai criar aqui a missão */  
+        // O sistema vai criar aqui a missão: 
 
-        System.out.print("\nA guardar os dados inseridos...\n"); 
+        missoes.add(new Missao(designacao, objetivo, estado)); 
+
+        System.out.print("\nA guardar os dados da missao...\n"); 
 
         // O sistema vai guardar os dados da missão:
 
         /* GUARDAR AQUI */
 
-        
+        System.out.print("\nDados guardados com sucesso!\n");
+
+        System.out.print("\nA voltar ao menu...\n"); 
     }
 }

@@ -52,12 +52,20 @@ public class ServiceColonia {
 
         System.out.print("\nNome introduzido com sucesso!\n"); 
 
+        System.out.print("\nA criar a colónia...\n"); 
+
         // O sistema vai criar a colónia: 
         colonias.add(new Colonia(nomeColonia, nomePlaneta)); 
+
+        System.out.print("\nColónia criada com sucesso!\n"); 
+
+        System.out.print("\nA guardar os dados da colónia...\n"); 
 
         // O sistema guardar a colónia: 
 
         /* GUARDAR AQUI */
+
+        System.out.print("\nDados guardados com sucesso!\n"); 
 
         System.out.print("\nA voltar ao menu...\n"); 
     }

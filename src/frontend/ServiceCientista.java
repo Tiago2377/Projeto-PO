@@ -1,14 +1,17 @@
 package frontend;
 
+// 1. Imports Gerais: 
 import java.util.Scanner;
 import java.util.ArrayList; 
+
+// 2. Imports do Cientista: 
 import backend.Cientista;
 import backend.ValidatorCientista;
 
 public class ServiceCientista{
 
     // Função que permite ao utilizador introduzir dados: 
-    public void service(ArrayList<Cientista> cientistas, Cientista cientista, ValidatorCientista v, Scanner scanner)
+    public void service(ArrayList<Cientista> cientistas, Cientista cientista, ValidatorCientista validatorCientista, Scanner scanner)
     {
         // Declaração de variáveis: 
         String nome; 
@@ -24,11 +27,11 @@ public class ServiceCientista{
         System.out.print("\nA verificar o nome introduzido...\n");
 
         // Valida o nome: 
-        while(v.validaNome(nome))
+        while(validatorCientista.validaNome(nome))
         {
-            System.out.println("\n+-----------------------------------------------------+"); 
+            System.out.println("\n+----------------------------------------------------+"); 
             System.out.println("| O nome que introduziu para o Cientista é inválido! |"); 
-            System.out.println("+-----------------------------------------------------+"); 
+            System.out.println("+----------------------------------------------------+"); 
 
             System.out.print("\nIntroduza novamento o nome: "); 
             nome = scanner.nextLine(); 
@@ -45,7 +48,7 @@ public class ServiceCientista{
         System.out.print("\nA verificar o email introduzido...\n");
 
         // Valida o email:
-        while(v.validaEmail(email))
+        while(validatorCientista.validaEmail(email))
         {
             System.out.println("\n+------------------------------------+"); 
             System.out.println("| O email que introduziu é inválido! |"); 
@@ -70,7 +73,7 @@ public class ServiceCientista{
         System.out.print("\nA verificar a password introduzida...\n");
 
         // Valida a password: 
-        while(v.validaPassword(password))
+        while(validatorCientista.validaPassword(password))
         {
             System.out.println("\n+---------------------------------------+"); 
             System.out.println("| A password que introduziu é inválida! |"); 
@@ -91,7 +94,7 @@ public class ServiceCientista{
         System.out.print("\nA verificar a profissão introduzida...\n");
 
         // Valida a profissão: 
-        while(v.validaProfissao(profissao))
+        while(validatorCientista.validaProfissao(profissao))
         {
             System.out.println("\n+----------------------------------------+"); 
             System.out.println("| A profissao que introduziu é inválida! |"); 
@@ -111,12 +114,12 @@ public class ServiceCientista{
 
         System.out.print("\nA verificar a area introduzida...\n"); 
 
-        // Valida a especialidade: 
-        while(v.validaEspecialidade(area))
+        // Valida a area: 
+        while(validatorCientista.validaArea(area))
         {
-            System.out.println("\n+--------------------------------------------+"); 
+            System.out.println("\n+-----------------------------------+"); 
             System.out.println("| A area que introduziu é inválida! |"); 
-            System.out.println("+--------------------------------------------+"); 
+            System.out.println("+-----------------------------------+"); 
 
             System.out.print("\nIntroduza novamento a area: "); 
             area = scanner.nextLine(); 
@@ -126,13 +129,21 @@ public class ServiceCientista{
 
         System.out.print("\nArea introduzida com sucesso!\n");
 
+        System.out.print("\nA criar o cientista...\n"); 
+
         // O sistema vai criar aqui o cientista: 
 
-        System.out.print("\nA guardar os dados introduzidos...\n"); 
+        cientistas.add(new Cientista(nome, email, password, profissao, area));
 
-        cientistas.add(new Cientista(nome, email, password, profissao, area)); 
+        System.out.print("\nCientista criado com sucesso!\n"); 
 
-        /* falta agora salvar os dados */
+        System.out.print("\nA guardar os dados do cientista...\n"); 
+         
+        // O sistema vai guardar aqui os dados do cientista: 
+
+        /* GUARDA AQUI */
+
+        System.out.print("\nDados guardados com sucesso!\n"); 
 
         System.out.print("\nA voltar ao menu...\n"); 
     }

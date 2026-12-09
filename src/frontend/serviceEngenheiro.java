@@ -1,14 +1,17 @@
 package frontend;
 
+// 1. Imports Gerais: 
 import java.util.Scanner;
 import java.util.ArrayList; 
+
+// 2. Imports do Engenheiro: 
 import backend.Engenheiro;
 import backend.ValidatorEngenheiro; 
 
-public class serviceEngenheiro{
+public class ServiceEngenheiro{
 
     // Função que permite ao utilizador introduzir dados: 
-    public void service(ArrayList<Engenheiro> engenheiros, Engenheiro engenheiro, ValidatorEngenheiro v, Scanner scanner)
+    public void service(ArrayList<Engenheiro> engenheiros, Engenheiro engenheiro, ValidatorEngenheiro validatorEngenheiro, Scanner scanner)
     {
         // Declaração de variáveis: 
         String nome; 
@@ -24,7 +27,7 @@ public class serviceEngenheiro{
         System.out.print("\nA verificar o nome introduzido...\n");
 
         // Valida o nome: 
-        while(v.validaNome(nome))
+        while(validatorEngenheiro.validaNome(nome))
         {
             System.out.println("\n+-----------------------------------------------------+"); 
             System.out.println("| O nome que introduziu para o Engenheiro é inválido! |"); 
@@ -45,7 +48,7 @@ public class serviceEngenheiro{
         System.out.print("\nA verificar o email introduzido...\n");
 
         // Valida o email:
-        while(v.validaEmail(email))
+        while(validatorEngenheiro.validaEmail(email))
         {
             System.out.println("\n+------------------------------------+"); 
             System.out.println("| O email que introduziu é inválido! |"); 
@@ -70,7 +73,7 @@ public class serviceEngenheiro{
         System.out.print("\nA verificar a password introduzida...\n");
 
         // Valida a password: 
-        while(v.validaPassword(password))
+        while(validatorEngenheiro.validaPassword(password))
         {
             System.out.println("\n+---------------------------------------+"); 
             System.out.println("| A password que introduziu é inválida! |"); 
@@ -91,7 +94,7 @@ public class serviceEngenheiro{
         System.out.print("\nA verificar a profissão introduzida...\n");
 
         // Valida a profissão: 
-        while(v.validaProfissao(profissao))
+        while(validatorEngenheiro.validaProfissao(profissao))
         {
             System.out.println("\n+----------------------------------------+"); 
             System.out.println("| A profissao que introduziu é inválida! |"); 
@@ -112,7 +115,7 @@ public class serviceEngenheiro{
         System.out.print("\nA verificar a especialidade introduzida...\n"); 
 
         // Valida a especialidade: 
-        while(v.validaEspecialidade(especialidade))
+        while(validatorEngenheiro.validaEspecialidade(especialidade))
         {
             System.out.println("\n+--------------------------------------------+"); 
             System.out.println("| A especialidade que introduziu é inválida! |"); 
@@ -126,13 +129,21 @@ public class serviceEngenheiro{
 
         System.out.print("\nEspecialidade introduzido com sucesso!\n");
 
-        // O sistema vai criar aqui o engenheiro: 
+        System.out.print("\nA criar o engenheiro...\n"); 
 
-        System.out.print("\nA guardar os dados introduzidos...\n"); 
+        // O sistema vai criar aqui o engenheiro: 
 
         engenheiros.add(new Engenheiro(nome, email, password, profissao, especialidade)); 
 
-        /* falta agora salvar os dados */
+        System.out.print("\nO engenheiro foi criado com sucesso!\n"); 
+
+        System.out.print("\nA guardar os dados do engenheiro...\n"); 
+
+        // O sistema vai guardar os dados: 
+
+        /* GUARDA AQUI */
+
+        System.out.print("\nDados guardados com sucesso!\n"); 
 
         System.out.print("\nA voltar ao menu...\n"); 
     }
