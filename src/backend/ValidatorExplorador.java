@@ -1,7 +1,9 @@
 package backend;
 
-public class ValidatorExplorador {
+import java.util.ArrayList;
 
+public class ValidatorExplorador {
+    
     // Função que verifica o nome: 
     public boolean validaNome(String nomeExplorador)
     { 
@@ -40,5 +42,22 @@ public class ValidatorExplorador {
         
         // Caso não esteja vazio: 
         else return false; 
+    }
+
+    // Função que valida a existência do Engenheiro no sistema: 
+    public boolean validaExistencia(ArrayList<Explorador> exploradores, String email, String password)
+    {
+        // Vai percorrer a lista de engenheiros: 
+        for(int i = 0; i<exploradores.size(); i++)
+        {
+            // Caso o email e a password sejam válidos: 
+            if(exploradores.get(i).getEmailHabitante().equals(email) && exploradores.get(i).getPasswordHabitante().equals(password))
+            {
+                return true; 
+            } 
+        }
+
+        // Caso o email ou a password ou ambos sejam inválidos: 
+        return false; 
     }
 }
