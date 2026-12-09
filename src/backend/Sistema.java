@@ -12,7 +12,11 @@ public class Sistema {
     
     // Funções que incrementam os valores de cima: 
 
+<<<<<<< HEAD
     // 1. Atualiza o total de Habitantes do sistema: 
+=======
+    // 1. Atualiza o total de Habitantes dpo sistema: 
+>>>>>>> 3ceda605368dafddcf7236b7d2c4aeaf3aa8f96c
     public int atualizaTotalHabitantes()
     {
         return totalHabitantesSistema++; 

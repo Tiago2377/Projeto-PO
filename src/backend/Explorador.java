@@ -7,6 +7,11 @@ public class Explorador extends Habitante{
     {
         super(nomeExplorador, emailExplorador, passwordExplorador, profissaoExplorador); 
     }
+<<<<<<< HEAD
+=======
+
+    
+>>>>>>> 3ceda605368dafddcf7236b7d2c4aeaf3aa8f96c
     
     @Override
     public String toString()

@@ -41,6 +41,7 @@ public class ValidatorAdministrador {
         // Caso não esteja vazio: 
         else return false; 
     }
+<<<<<<< HEAD
 
     // Função que valida a existência do Engenheiro no sistema: 
     public boolean validaExistencia(Administrador administrador, String email, String password)
@@ -55,4 +56,6 @@ public class ValidatorAdministrador {
         // Caso o email ou a password ou ambos sejam inválidos: 
         else return false; 
     }
+=======
+>>>>>>> 3ceda605368dafddcf7236b7d2c4aeaf3aa8f96c
 }

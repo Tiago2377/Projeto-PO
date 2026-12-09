@@ -1,7 +1,10 @@
 package backend;
 
+<<<<<<< HEAD
 import java.util.ArrayList;
 
+=======
+>>>>>>> 3ceda605368dafddcf7236b7d2c4aeaf3aa8f96c
 public class ValidatorGestor {
 
     // Função que verifica o nome: 
@@ -43,6 +46,7 @@ public class ValidatorGestor {
         // Caso não esteja vazio: 
         else return false; 
     }
+<<<<<<< HEAD
 
     // Função que valida a existência do Engenheiro no sistema: 
     public boolean validaExistencia(ArrayList<Gestor> gestores, String email, String password)
@@ -60,4 +64,6 @@ public class ValidatorGestor {
         // Caso o email ou a password ou ambos sejam inválidos: 
         return false; 
     }
+=======
+>>>>>>> 3ceda605368dafddcf7236b7d2c4aeaf3aa8f96c
 }
